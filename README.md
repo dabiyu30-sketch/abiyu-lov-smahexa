@@ -1,1 +1,0 @@
-# abiyu-lov-smahexa
